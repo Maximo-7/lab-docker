@@ -1,0 +1,8 @@
+PS C:\Users\Alvaro\blast> docker image ls
+                                                                                                                            i Info →   U  In Use
+IMAGE                             ID             DISK USAGE   CONTENT SIZE   EXTRA
+biocontainers/blast:v2.2.31_cv2   238717ec6983       2.99GB          831MB    U 
+docker/getting-started:latest     d79336f4812b       73.9MB         21.4MB
+docker/welcome-to-docker:latest   c4d56c24da4f       22.2MB         6.03MB
+hello-world:latest                d4aaab6242e0       25.9kB         9.52kB
+ubuntu:latest                     c35e29c94501        119MB         31.7MB
